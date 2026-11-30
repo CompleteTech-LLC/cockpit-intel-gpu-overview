@@ -14,13 +14,24 @@ The exporter runs as root because Intel GPU utilization and temperature metrics 
 
 ## Install
 
+Use an apt-based Linux host with systemd, Python 3, and Cockpit's Overview and Metrics pages installed. Confirm that `xpu-smi` detects the Intel Arc Pro B60 before running the installer. The installer updates Cockpit's shared pages, so review [the installer](scripts/install.sh) before running it on a managed host.
+
 From the repository root on the target host:
 
 ```bash
 sudo ./scripts/install.sh
 ```
 
-Then refresh the Cockpit browser tab.
+Then refresh the Cockpit tab and open the GPU page. The Overview and Metrics pages should also show GPU data.
+
+### Verify telemetry
+
+```bash
+systemctl status cockpit-intel-gpu-exporter.service
+sudo journalctl -u cockpit-intel-gpu-exporter.service -b -n 50 --no-pager
+```
+
+The service writes its latest reading to `/run/cockpit-intel-gpu/metrics.json` and minute history to `/run/cockpit-intel-gpu/history.json`. If the page loads without readings, check the exporter status and confirm `xpu-smi` can see the device on the host.
 
 The installer needs root, installs `lm-sensors` through `apt-get` (it exits on hosts without `apt-get` unless `sensors` is already present), downloads the Cockpit Sensors package from its GitHub releases unless `/usr/share/cockpit/sensors` already exists, and edits Cockpit's Overview and Metrics `index.html` files, saving `.cockpit-intel-gpu.bak` backups beside them.
 
@@ -39,6 +50,8 @@ This host currently uses `xpu-smi` from the Intel graphics package feed. Intel's
 - Small script/style references in `/usr/share/cockpit/systemd/index.html` and `/usr/share/cockpit/metrics/index.html`
 
 ## Uninstall
+
+Run [the uninstall script](scripts/uninstall.sh) from the repository root to remove the exporter and restore the saved Cockpit page files.
 
 ```bash
 sudo ./scripts/uninstall.sh
