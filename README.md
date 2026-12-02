@@ -1,6 +1,36 @@
-<p align="center"><img src="assets/banner.jpg" alt="An isometric graphics card on a server rack sending glowing telemetry traces up into floating gauge, temperature and line-chart dashboards." width="100%"></p>
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="cockpit-intel-gpu-overview by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech LLC** · [All repositories](https://github.com/CompleteTech-LLC) · [Contributing](https://github.com/CompleteTech-LLC/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
 
 # Cockpit Intel GPU Overview
+
+<!-- showcase:badges:start -->
+![Language Python](https://img.shields.io/badge/language-Python-1E3A8A)
+![Type Workspace](https://img.shields.io/badge/type-Workspace-005ADD)
+![License MIT](https://img.shields.io/badge/license-MIT-64748B)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=e01dcce967bbf7a721147ee9109aa4a53fa8fb77245fab3090f5ec40a9681800 -->
+**Monitor Intel Arc Pro B60 GPU telemetry in Cockpit with data from xpu-smi.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+## About
+
+<p align="center"><img src="assets/banner.jpg" alt="An isometric graphics card on a server rack sending glowing telemetry traces up into floating gauge, temperature and line-chart dashboards." width="100%"></p>
+
 
 Cockpit extension that shows Intel Arc Pro B60 GPU telemetry collected from `xpu-smi`, for Linux hosts that already run Cockpit. It was written for one host (an Arc Pro B60 on an apt-based Linux system); other hardware and distributions are not covered here.
 
@@ -37,7 +67,9 @@ The installer needs root, installs `lm-sensors` through `apt-get` (it exits on h
 
 This host currently uses `xpu-smi` from the Intel graphics package feed. Intel's full `xpumanager` package conflicts with `xpu-smi`, so do not install both on the same system. Keep `xpu-smi` for the Cockpit page unless you explicitly want to switch to the full XPU Manager daemon for REST/Prometheus workflows.
 
-## Files Installed
+## Notes
+
+### Files Installed
 
 - `/usr/local/libexec/cockpit-intel-gpu-exporter`
 - `/etc/systemd/system/cockpit-intel-gpu-exporter.service`
@@ -49,7 +81,7 @@ This host currently uses `xpu-smi` from the Intel graphics package feed. Intel's
 - `/usr/share/cockpit/metrics/metrics-intel-gpu.css`
 - Small script/style references in `/usr/share/cockpit/systemd/index.html` and `/usr/share/cockpit/metrics/index.html`
 
-## Uninstall
+### Uninstall
 
 Run [the uninstall script](scripts/uninstall.sh) from the repository root to remove the exporter and restore the saved Cockpit page files.
 
@@ -60,3 +92,21 @@ sudo ./scripts/uninstall.sh
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->

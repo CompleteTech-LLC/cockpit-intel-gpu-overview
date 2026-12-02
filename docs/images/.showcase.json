@@ -21,11 +21,80 @@
   "visibility": "public"
  },
  "outputs": {
-  "card.svg": {
-   "bytes": 21114,
-   "fingerprint": "0d8fd29848b6e5e8cc259b1cc9978bfc44a1829a765f5d9eab8c6d451f882046",
+  "README.md": {
+   "bytes": 5672,
+   "fingerprint": "39a6235b5a74bff8497aaa9f6f3904607cbe5507d2b55923f5870226f3016a60",
    "repository_id": 1210481605,
-   "sha256": "508f44790ce8f68386e6168cf9399b89f0e691f7743ced826cd24d99e060e09d"
+   "sha256": "77b9c3f2bd37fab4378bec9755fe730d0c36ae11fa60f4e5d9edbf9f6f69cf60",
+   "staged_description": {
+    "live_description_sha256": "22b3a889f27b4d2e8d6a51dca51202164dbb943098423eec76c7867fde3820e0",
+    "sha256": "4f0bc1a9b390c1c17933e8c4f8fd9d2286b24a6f630adccca975147d1742d3a1",
+    "text": "Monitor Intel Arc Pro B60 GPU telemetry in Cockpit with data from xpu-smi."
+   },
+   "tagline_sha256": "e790a61872aa42e18c700bc8f74dc2f995a20c80c4154719e81cfdf40cbae3c9"
+  },
+  "banner.png": {
+   "bytes": 57469,
+   "chips": [
+    {
+     "box": [
+      520,
+      238.6,
+      96.1,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Python"
+    },
+    {
+     "box": [
+      628.1,
+      238.6,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    },
+    {
+     "box": [
+      720.2,
+      238.6,
+      134.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Config files"
+    }
+   ],
+   "fingerprint": "cc1328f7d0dde05a77e64fdc3d599dc7de0dac6bf414955fd85fe0edb8fe5fc2",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1210481605,
+   "scale": 1,
+   "sha256": "c1d6573dc2e52b4d58021bdfc5d7020201f0c9d2475af372b6b1dec817bd02d6",
+   "staged_description": {
+    "live_description_sha256": "22b3a889f27b4d2e8d6a51dca51202164dbb943098423eec76c7867fde3820e0",
+    "sha256": "4f0bc1a9b390c1c17933e8c4f8fd9d2286b24a6f630adccca975147d1742d3a1",
+    "text": "Monitor Intel Arc Pro B60 GPU telemetry in Cockpit with data from xpu-smi."
+   }
+  },
+  "card.svg": {
+   "bytes": 25603,
+   "fingerprint": "cc1328f7d0dde05a77e64fdc3d599dc7de0dac6bf414955fd85fe0edb8fe5fc2",
+   "repository_id": 1210481605,
+   "sha256": "6464d3b4c1c191abce71ec110e8de42f319901313be670df931fabbf3d7b1f31",
+   "staged_description": {
+    "live_description_sha256": "22b3a889f27b4d2e8d6a51dca51202164dbb943098423eec76c7867fde3820e0",
+    "sha256": "4f0bc1a9b390c1c17933e8c4f8fd9d2286b24a6f630adccca975147d1742d3a1",
+    "text": "Monitor Intel Arc Pro B60 GPU telemetry in Cockpit with data from xpu-smi."
+   }
   }
  },
  "schema": 1,
